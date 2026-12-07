@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>محمد عتيبة | Mohamed Etiba</title>
-<meta name="description" content="محمد عتيبة: بساعد البيزنس الصغير والمتوسط يكبر بحلول ذكية وتكلفة قليلة. مؤسس فلك وسوووبر دكتور وبندا، وبودكاست برا الروشتة.">
+<meta name="description" content="محمد عتيبة: مؤسس فلك وبندا. بساعد بيزنسز تانية تكبر زي iBrand وI.C Robotics ومستشفى الجوهرة ود. أحمد سامي، وبعمل مبادرات زي بودكاست برا الروشتة.">
 <meta property="og:title" content="محمد عتيبة | Mohamed Etiba">
 <meta property="og:description" content="بيزنس، وتسويق، وتكنولوجيا. كل اللي ببنيه في مكان واحد.">
 <meta property="og:image" content="https://bwetiba.falak.agency/assets/etiba.jpg">
@@ -120,6 +120,13 @@ section{padding:76px 0}
 .v:hover .go svg{transform:translate(-3px,-3px)}
 .v.soon{cursor:default}.v.soon .go{color:var(--ink-2)}
 .t-falak{background:linear-gradient(135deg,#25658B,#173f58)}
+.t-ibrand{background:linear-gradient(135deg,#0F9D58,#0b6b3e)}
+.t-white{background:#fff;border-bottom:1px solid var(--line)}
+.t-deep{background:var(--deep)}
+.v .top .lg{width:auto;height:auto;max-width:62%;max-height:110px;object-fit:contain}
+.v:hover .top .lg{transform:scale(1.05)}
+.vgrid.two{grid-template-columns:repeat(2,1fr)}.vgrid.two .v .top{height:210px}
+.grp{margin-top:70px}
 .t-panda{background:linear-gradient(135deg,#1d1d1d,#3b3b3b)}
 .t-ic{background:linear-gradient(135deg,#F0A04B,#d9782b)}
 .t-maawan{background:linear-gradient(135deg,#7B6CF6,#4c3fb8)}
@@ -127,7 +134,7 @@ section{padding:76px 0}
 .t-falak:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#fff;top:calc(50% - 80px);animation:orbit 6s linear infinite}
 @keyframes orbit{from{transform:rotate(0) translateY(0)}to{transform:rotate(360deg)}}
 @media (max-width:900px){.vgrid{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.vgrid{grid-template-columns:1fr}}
+@media (max-width:600px){.vgrid,.vgrid.two{grid-template-columns:1fr}}
 
 /* skills */
 .skills .list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
@@ -199,7 +206,7 @@ footer img{height:28px;width:auto;opacity:.85}
 <header class="bar" id="bar">
   <div class="wrap">
     <a href="#top" aria-label="أول الصفحة"><img class="logo" src="assets/etiba-logo-white.svg" alt="بيزنس مع عتيبه" width="140" height="34"></a>
-    <nav aria-label="أقسام الصفحة"><a href="#about">عني</a><a href="#ventures">اللي ببنيه</a><a href="#skills">بعمل إيه</a><a href="#tv">التلفزيون</a><a href="#contact">تواصل</a></nav>
+    <nav aria-label="أقسام الصفحة"><a href="#about">عني</a><a href="#ventures">شغلي</a><a href="#skills">بعمل إيه</a><a href="#tv">التلفزيون</a><a href="#contact">تواصل</a></nav>
     <a class="btn btn-mint" href="https://wa.me/201019008123" target="_blank" rel="noopener">كلّمني</a>
   </div>
   <i class="prog" id="prog"></i>
@@ -212,17 +219,16 @@ footer img{height:28px;width:auto;opacity:.85}
     <div>
       <p class="hi rv">hey, I'm Etiba</p>
       <h1 class="rv" style="--d:.08s">محمد عتيبة<span class="en">Mohamed Etiba</span></h1>
-      <p class="roles rv" style="--d:.16s">مؤسس <span class="rot" id="rot"><span class="on">فلك</span><span>سوووبر دكتور</span><span>بندا</span><span>برا الروشتة</span><span>بيزنس مع عتيبة</span></span></p>
-      <p class="lede rv" style="--d:.24s">بساعد البيزنس الصغير والمتوسط يكبر، بحلول ذكية وتكلفة قليلة. بشتغل في التسويق والمبيعات والتكنولوجيا، والصفحة دي فيها كل اللي ببنيه.</p>
-      <div class="ctas rv" style="--d:.32s"><a class="btn btn-mint" href="#ventures">شوف اللي ببنيه</a><a class="btn btn-line" href="https://wa.me/201019008123" target="_blank" rel="noopener">كلّمني واتساب</a></div>
+      <p class="roles rv" style="--d:.16s">مؤسس <span class="rot" id="rot"><span class="on">فلك</span><span>بندا</span></span></p>
+      <p class="lede rv" style="--d:.24s">وبساعد بيزنسز تانية تكبر، زي iBrand وI.C Robotics ومستشفى الجوهرة ود. أحمد سامي المغازي. وبعمل حاجات مختلفة، زي بودكاست «برا الروشتة».</p>
+      <div class="ctas rv" style="--d:.32s"><a class="btn btn-mint" href="#ventures">شوف شغلي</a><a class="btn btn-line" href="https://wa.me/201019008123" target="_blank" rel="noopener">كلّمني واتساب</a></div>
     </div>
     <div class="me rv" style="--d:.2s">
       <div class="ring" aria-hidden="true"></div>
       <div class="arch"><img src="assets/etiba.jpg" alt="محمد عتيبة" width="680" height="675"></div>
-      <span class="chip c1"><i></i>مصر · السعودية · عُمان</span>
-      <span class="chip c2"><i></i>بيزنس + تكنولوجيا</span>
-      <span class="chip c3"><i></i>بحب التنس</span>
-    </div>
+      
+      
+      </div>
   </div>
   <span class="scrollcue" aria-hidden="true"></span>
 </section>
@@ -253,35 +259,18 @@ footer img{height:28px;width:auto;opacity:.85}
 
 <section class="ventures" id="ventures">
   <div class="wrap">
-    <p class="eyebrow rv">what I'm building</p>
-    <h2 class="h2 rv">اللي ببنيه</h2>
-    <p class="sub rv">كل مشروع ليه صفحته. دوس على أي كارت وهيفتحلك.</p>
-    <div class="vgrid">
-      <a class="v rv" href="https://falak.agency" target="_blank" rel="noopener">
-        <div class="top t-falak"><span class="mark">FALAK<small>فلك</small></span></div>
-        <div class="body"><span class="tag">وكالة حلول أعمال</span><h3>فلك</h3><p>تسويق، وإعلانات، ومتاجر إلكترونية، وإنتاج محتوى، ومبيعات. في مصر والسعودية وعُمان.</p><span class="go">falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
-      </a>
-      <a class="v rv" style="--d:.08s" href="https://superdoctor.falak.agency" target="_blank" rel="noopener">
-        <div class="top"><img src="assets/as2.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="tag">أول حاضنة أعمال طبية</span><h3>سوووبر دكتور</h3><p>برنامج بيبني اسم الدكتور أونلاين: بودكاست، وسوشيال ميديا، وتصوير، وظهور تلفزيوني.</p><span class="go">superdoctor.falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
-      </a>
-      <a class="v rv" style="--d:.16s" href="https://baraelroshta.falak.agency" target="_blank" rel="noopener">
-        <div class="top"><img src="assets/studio.jpg" alt="" loading="lazy"></div>
-        <div class="body"><span class="tag">بودكاست طبي</span><h3>برا الروشتة</h3><p>دكتور وضيف من بره الطب، بيتكلموا في الصحة بلغة الناس.</p><span class="go">baraelroshta.falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
-      </a>
-      <a class="v rv" href="https://pandacg.org" target="_blank" rel="noopener">
-        <div class="top t-panda"><span class="mark">PANDA<small>بندا</small></span></div>
-        <div class="body"><span class="tag">مكتب تصميم هندسي</span><h3>بندا</h3><p>تصميم معماري وإظهار، للمكاتب والشركات الهندسية.</p><span class="go">pandacg.org<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
-      </a>
-      <div class="v soon rv" style="--d:.08s">
-        <div class="top t-ic"><span class="mark">I.C<small>Robotics Schools</small></span></div>
-        <div class="body"><span class="tag">تعليم STEM</span><h3>I.C Robotics Schools</h3><p>برامج ذكاء اصطناعي وروبوتات وبرمجة لمدارس K-12.</p><span class="go">قريب</span></div>
-      </div>
-      <a class="v rv" style="--d:.16s" href="https://www.facebook.com/profile.php?id=61585452014440" target="_blank" rel="noopener">
-        <div class="top" style="background:var(--deep)"><img src="assets/etiba-logo-white.svg" alt="" style="width:62%;height:auto;object-fit:contain"></div>
-        <div class="body"><span class="tag">صفحتي</span><h3>بيزنس مع عتيبة</h3><p>أفكار وحلول لنمو البيزنس بتكلفة قليلة، وشروحات لو هتنفذ بنفسك.</p><span class="go">facebook<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
-      </a>
-    </div>
+    <p class="eyebrow rv">founder</p>
+    <h2 class="h2 rv">مؤسس</h2>
+    <div class="vgrid two"><a class="v rv" href="https://falak.agency" target="_blank" rel="noopener"><div class="top t-falak"><span class="mark">FALAK<small>فلك</small></span></div><div class="body"><span class="tag">مؤسس</span><h3>فلك</h3><p>وكالة حلول أعمال: تسويق، وإعلانات، ومتاجر إلكترونية، وإنتاج محتوى، ومبيعات. في مصر والسعودية وعُمان.</p><span class="go">falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="v rv" style="--d:0.08s" href="https://pandacg.org" target="_blank" rel="noopener"><div class="top t-panda"><span class="mark">PANDA<small>بندا</small></span></div><div class="body"><span class="tag">مؤسس</span><h3>بندا</h3><p>مكتب تصميم هندسي: تصميم معماري وإظهار، للمكاتب والشركات الهندسية.</p><span class="go">pandacg.org<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a></div>
+
+    <div class="grp"><p class="eyebrow rv">businesses I help</p>
+    <h2 class="h2 rv">بيزنسز بساعدها تكبر</h2>
+    <p class="sub rv">ده جزء من العملاء اللي بشتغل معاهم، وفيه غيرهم كتير تحت.</p></div>
+    <div class="vgrid"><div class="v soon rv"><div class="top t-ibrand"><span class="mark">iBrand<small>صيدلية أونلاين · السعودية</small></span></div><div class="body"><span class="tag">إعلانات جوجل وميتا</span><h3>iBrand</h3><p>متجر صيدلية على سلة في السعودية. بدير إعلاناته على جوجل وميتا.</p></div></div><div class="v soon rv" style="--d:0.08s"><div class="top t-ic"><span class="mark">I.C<small>Robotics Schools</small></span></div><div class="body"><span class="tag">تعليم STEM</span><h3>I.C Robotics Schools</h3><p>برامج ذكاء اصطناعي وروبوتات وبرمجة للمدارس. شغل على المبيعات والتسويق والأنظمة.</p></div></div><a class="v rv" style="--d:0.16s" href="https://superdoctor.falak.agency/gohara/" target="_blank" rel="noopener"><div class="top t-white"><img class="lg" src="assets/logo-gohara.png" alt="" loading="lazy"></div><div class="body"><span class="tag">هوية وتسويق</span><h3>مستشفى الجوهرة</h3><p>مستشفى متكاملة جديدة في المنصورة. بنعمل الهوية والتسويق.</p><span class="go">صفحة المستشفى<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="v rv" href="https://ahmedsamyelmoghazy.com" target="_blank" rel="noopener"><div class="top"><img src="assets/as2.jpg" alt="" loading="lazy"></div><div class="body"><span class="tag">سوشيال ميديا وموقع</span><h3>د. أحمد سامي المغازي</h3><p>4.1 مليون مشاهدة في سنة، وبيج بدأت من صفر ووصلت 12 ألف متابع.</p><span class="go">ahmedsamyelmoghazy.com<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><div class="v soon rv" style="--d:0.08s"><div class="top t-white"><img class="lg" src="assets/logo-madar.png" alt="" loading="lazy"></div><div class="body"><span class="tag">إعلانات ومحتوى</span><h3>مجمع عيادات المدار</h3><p>100% نمو في المبيعات في أول 6 شهور، وبعدها 5 إلى 8% شهريًا.</p></div></div><div class="v soon rv" style="--d:0.16s"><div class="top t-white"><img class="lg" src="assets/logo-biondi.png" alt="" loading="lazy"></div><div class="body"><span class="tag">سوشيال ميديا وإعلانات</span><h3>Biondi Clinic</h3><p>عيادة تجميل في المنصورة. محتوى شهري وإعلانات ورسايل.</p></div></div></div>
+
+    <div class="grp"><p class="eyebrow rv">side things</p>
+    <h2 class="h2 rv">وحاجات تانية بعملها</h2></div>
+    <div class="vgrid"><a class="v rv" href="https://baraelroshta.falak.agency" target="_blank" rel="noopener"><div class="top"><img src="assets/studio.jpg" alt="" loading="lazy"></div><div class="body"><span class="tag">بودكاست طبي</span><h3>برا الروشتة</h3><p>دكتور وضيف من بره الطب، بيتكلموا في الصحة بلغة الناس.</p><span class="go">baraelroshta.falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="v rv" style="--d:0.08s" href="https://superdoctor.falak.agency" target="_blank" rel="noopener"><div class="top"><img src="assets/podcast-cover.jpg" alt="" loading="lazy" style="object-position:50% 0"></div><div class="body"><span class="tag">أول حاضنة أعمال طبية</span><h3>سوووبر دكتور</h3><p>برنامج بيبني اسم الدكتور أونلاين: بودكاست، وسوشيال ميديا، وتصوير، وظهور تلفزيوني.</p><span class="go">superdoctor.falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a><a class="v rv" style="--d:0.16s" href="https://www.facebook.com/profile.php?id=61585452014440" target="_blank" rel="noopener"><div class="top t-deep"><img src="assets/etiba-logo-white.svg" alt="" style="width:62%;height:auto;object-fit:contain"></div><div class="body"><span class="tag">صفحتي</span><h3>بيزنس مع عتيبة</h3><p>أفكار وحلول لنمو البيزنس بتكلفة قليلة، وشروحات لو هتنفذ بنفسك.</p><span class="go">facebook<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div></a></div>
   </div>
 </section>
 
