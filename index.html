@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد عتيبة | Mohamed Etiba</title>
+<meta name="description" content="محمد عتيبة: بساعد البيزنس الصغير والمتوسط يكبر بحلول ذكية وتكلفة قليلة. مؤسس فلك وسوووبر دكتور وبندا، وبودكاست برا الروشتة.">
+<meta property="og:title" content="محمد عتيبة | Mohamed Etiba">
+<meta property="og:description" content="بيزنس، وتسويق، وتكنولوجيا. كل اللي ببنيه في مكان واحد.">
+<meta property="og:image" content="https://bwetiba.falak.agency/assets/etiba.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/etiba-avatar.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0D7A6D;--teal-d:#0A6458;--teal-5:#14A593;--mint:#E3F4F0;--mint-3:#8FE3D4;--ink:#0A2F2B;--deep:#061A17;--ink-2:#4A6B66;--line:#CFE5E0;--dot:#E05AA3;--r:18px;--body:'Alexandria','Noto Sans Arabic',system-ui,sans-serif;--hand:'Caveat','Segoe Script',cursive}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:70px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.85 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-weight:700;line-height:1.35}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--teal-5);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.eyebrow{font:700 26px/1 var(--hand);color:var(--teal-5);direction:ltr;text-align:right}
+.h2{font-size:clamp(26px,3.6vw,40px);color:var(--ink);max-width:22ch;margin-top:6px}
+.sub{color:var(--ink-2);margin-top:10px;max-width:52ch}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 15px/1 var(--body);text-decoration:none;border:0;border-radius:999px;padding:15px 24px;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn-mint{background:var(--mint-3);color:var(--deep)}.btn-mint:hover{background:#fff}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}.btn-line:hover{background:rgba(255,255,255,.1)}
+.btn-teal{background:var(--teal);color:#fff}.btn-teal:hover{background:var(--teal-d)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* top bar */
+.bar{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .3s,box-shadow .3s}
+.bar.solid{background:rgba(6,26,23,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+.bar .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.bar .logo{height:34px;width:auto}
+.bar nav{display:flex;gap:4px;flex:1;justify-content:center}
+.bar nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;transition:background .2s,color .2s}
+.bar nav a:hover,.bar nav a.on{background:rgba(255,255,255,.1);color:#fff}
+.bar .btn{padding:11px 18px;font-size:14px}
+.prog{position:absolute;right:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,var(--dot),var(--teal-5))}
+@media (max-width:760px){.bar nav{display:none}.bar .wrap{justify-content:space-between}}
+
+/* hero */
+.hero{position:relative;background:var(--deep);color:#fff;padding:120px 0 90px;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;width:780px;height:780px;left:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(20,165,147,.38),transparent 62%);z-index:-1;animation:drift 14s ease-in-out infinite alternate}
+.hero:after{content:"";position:absolute;width:520px;height:520px;right:-180px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,rgba(224,90,163,.22),transparent 65%);z-index:-1;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.08)}}
+.grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hi{font:700 30px/1 var(--hand);color:var(--mint-3);direction:ltr;text-align:right}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.15;margin-top:12px;font-weight:800}
+.hero h1 .en{display:block;font-size:.42em;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.5px;margin-top:8px;direction:ltr;text-align:right}
+.roles{margin-top:22px;font-size:clamp(18px,2.2vw,22px);color:rgba(255,255,255,.8);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.roles .rot{position:relative;display:inline-grid;color:var(--mint-3);font-weight:700}
+.roles .rot span{grid-area:1/1;opacity:0;transform:translateY(60%);transition:opacity .45s,transform .45s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
+.roles .rot span.on{opacity:1;transform:none}
+.roles .rot span.out{opacity:0;transform:translateY(-60%)}
+.lede{margin-top:18px;color:rgba(255,255,255,.72);max-width:46ch;font-size:17px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.me{position:relative;justify-self:center;width:min(380px,82vw)}
+.me .arch{position:relative;border-radius:200px 200px 28px 28px;overflow:hidden;background:linear-gradient(180deg,var(--teal),var(--deep));aspect-ratio:4/5;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.me .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.me .ring{position:absolute;inset:-18px;border-radius:220px 220px 40px 40px;border:1.5px dashed rgba(143,227,212,.35);animation:spin 40s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 14px 34px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px;animation:float 5s ease-in-out infinite}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--dot);flex:none}
+.chip.c1{top:14%;right:-26px}.chip.c2{bottom:20%;left:-34px;animation-delay:-1.6s}.chip.c3{bottom:-14px;right:22%;animation-delay:-3s}
+.chip.c2 i{background:var(--teal-5)}.chip.c3 i{background:#F0A04B}
+@keyframes float{50%{transform:translateY(-10px)}}
+.scrollcue{position:absolute;left:50%;bottom:22px;width:26px;height:42px;border:2px solid rgba(255,255,255,.35);border-radius:20px;transform:translateX(-50%)}
+.scrollcue:after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:4px;background:var(--mint-3);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{60%{transform:translateY(12px);opacity:0}}
+@media (max-width:860px){.hero{padding-top:100px}.hero .wrap{grid-template-columns:1fr}.me{order:-1;width:min(300px,76vw)}.chip.c1{right:-12px}.chip.c2{left:-14px}.scrollcue{display:none}}
+
+/* numbers */
+.nums{background:var(--deep);color:#fff;padding:0 0 70px}
+.nums .row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);border-radius:var(--r);overflow:hidden}
+.nums .n{background:#0A231F;padding:26px 20px}
+.nums b{display:block;font-size:clamp(30px,4vw,44px);font-weight:800;color:var(--mint-3);line-height:1.15;direction:ltr;text-align:right}
+.nums .n>span{font-size:14px;color:rgba(255,255,255,.65)}
+@media (max-width:760px){.nums .row{grid-template-columns:1fr 1fr}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:start}
+.about p.big{font-size:clamp(19px,2.3vw,24px);line-height:1.75;color:var(--ink);margin-top:16px}
+.about p.big mark{background:linear-gradient(transparent 60%,var(--mint-3) 60%);color:inherit;padding:0 2px}
+.vals{display:grid;gap:12px}
+.val{display:flex;gap:16px;align-items:flex-start;background:var(--mint);border-radius:var(--r);padding:18px 20px;transition:transform .3s}
+.val:hover{transform:translateX(-6px)}
+.val .ic{flex:0 0 44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;color:var(--teal)}
+.val .ic svg{width:24px;height:24px}
+.val b{display:block;font-size:17px}
+.val span{font-size:14px;color:var(--ink-2)}
+@media (max-width:860px){.about .wrap{grid-template-columns:1fr}}
+
+/* ventures */
+.ventures{background:#F6FAF9}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.v{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;text-decoration:none;color:var(--ink);border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;transform-style:preserve-3d}
+.v:hover{box-shadow:0 26px 60px rgba(10,47,43,.14)}
+.v .top{height:170px;position:relative;overflow:hidden;display:grid;place-items:center}
+.v .top img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.v:hover .top img{transform:scale(1.06)}
+.v .top .mark{font:800 40px/1 var(--body);color:#fff;letter-spacing:1px}
+.v .top .mark small{display:block;font:700 14px/1.4 var(--body);opacity:.75;text-align:center;margin-top:6px;letter-spacing:0}
+.v .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.v .tag{align-self:flex-start;font-size:12px;font-weight:700;color:var(--teal);background:var(--mint);border-radius:999px;padding:3px 10px}
+.v h3{font-size:21px}
+.v p{font-size:14px;color:var(--ink-2)}
+.v .go{margin-top:auto;padding-top:10px;font-weight:700;font-size:14px;color:var(--teal);display:flex;align-items:center;gap:6px;direction:ltr;justify-content:flex-end}
+.v .go svg{width:16px;height:16px;transition:transform .25s}
+.v:hover .go svg{transform:translate(-3px,-3px)}
+.v.soon{cursor:default}.v.soon .go{color:var(--ink-2)}
+.t-falak{background:linear-gradient(135deg,#25658B,#173f58)}
+.t-panda{background:linear-gradient(135deg,#1d1d1d,#3b3b3b)}
+.t-ic{background:linear-gradient(135deg,#F0A04B,#d9782b)}
+.t-maawan{background:linear-gradient(135deg,#7B6CF6,#4c3fb8)}
+.t-falak:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;border:1.5px solid rgba(255,255,255,.25);animation:spin 18s linear infinite}
+.t-falak:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:#fff;top:calc(50% - 80px);animation:orbit 6s linear infinite}
+@keyframes orbit{from{transform:rotate(0) translateY(0)}to{transform:rotate(360deg)}}
+@media (max-width:900px){.vgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.vgrid{grid-template-columns:1fr}}
+
+/* skills */
+.skills .list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.sk{border:1.5px solid var(--line);border-radius:var(--r);padding:22px;position:relative;overflow:hidden;transition:border-color .3s}
+.sk:before{content:"";position:absolute;inset:auto 0 0 0;height:0;background:var(--mint);transition:height .45s cubic-bezier(.2,.7,.2,1);z-index:-1}
+.sk{isolation:isolate}.sk:hover{border-color:var(--teal-5)}.sk:hover:before{height:100%}
+.sk .no{font:700 28px/1 var(--hand);color:var(--dot)}
+.sk h3{font-size:18px;margin-top:8px}
+.sk p{font-size:14px;color:var(--ink-2);margin-top:6px}
+.sk .tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.sk .tools span{font-size:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:2px 10px;direction:ltr}
+@media (max-width:900px){.skills .list{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.skills .list{grid-template-columns:1fr}}
+
+/* clients marquee */
+.clients{padding:60px 0;overflow:hidden}
+.marq{display:flex;gap:16px;width:max-content;animation:marq 42s linear infinite;margin-top:28px}
+.marq.rev{animation-direction:reverse;animation-duration:50s;margin-top:16px}
+.clients:hover .marq{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(50%)}}
+.cl{height:84px;min-width:150px;padding:0 24px;border-radius:16px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-weight:700;color:var(--ink);white-space:nowrap}
+.cl img{max-height:54px;width:auto;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.cl:hover img{filter:none;opacity:1}
+
+/* tv */
+.tv{background:var(--deep);color:#fff;overflow:hidden}
+.tv .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.tv .h2{color:#fff}
+.tv .sub{color:rgba(255,255,255,.7)}
+.chans{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chans span{border:1.5px solid rgba(143,227,212,.4);color:var(--mint-3);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px}
+.tvpics{position:relative;height:420px}
+.tvpics img{position:absolute;border-radius:20px;object-fit:cover;box-shadow:0 26px 60px rgba(0,0,0,.4)}
+.tvpics .p1{width:62%;height:86%;right:0;top:0;object-position:50% 15%}
+.tvpics .p2{width:50%;height:58%;left:0;bottom:0;border:6px solid var(--deep)}
+@media (max-width:860px){.tv .wrap{grid-template-columns:1fr}.tvpics{height:340px}}
+
+/* off work */
+.off .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.off .head{grid-column:1/-1;margin-bottom:10px}
+.o{border-radius:22px;padding:26px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;color:#fff}
+.o h3{font-size:22px}.o p{font-size:14px;opacity:.85}
+.o .emoji{position:absolute;top:18px;left:22px;width:64px;height:64px}
+.o1{background:linear-gradient(135deg,#0D7A6D,#14A593)}
+.o2{background:linear-gradient(135deg,#0A2F2B,#1E5A52)}
+.o3{background:linear-gradient(135deg,#B8336F,#E05AA3)}
+.ball{animation:bounce 1.6s cubic-bezier(.5,0,.5,1) infinite alternate}
+@keyframes bounce{to{transform:translateY(16px) rotate(40deg)}}
+@media (max-width:760px){.off .wrap{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:linear-gradient(160deg,var(--teal),var(--deep));color:#fff;text-align:center}
+.contact .h2{color:#fff;margin:6px auto 0}
+.contact .sub{color:rgba(255,255,255,.75);margin:12px auto 0}
+.contact .eyebrow{text-align:center;color:var(--mint-3)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.lk{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;border-radius:16px;padding:14px 20px;font-weight:700;transition:background .25s,transform .25s}
+.lk:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
+.lk svg{width:22px;height:22px;flex:none}
+.lk.wa{background:#1FA855;border-color:#1FA855}
+footer{background:var(--deep);color:rgba(255,255,255,.55);font-size:13px;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+footer img{height:28px;width:auto;opacity:.85}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="bar" id="bar">
+  <div class="wrap">
+    <a href="#top" aria-label="أول الصفحة"><img class="logo" src="assets/etiba-logo-white.svg" alt="بيزنس مع عتيبه" width="140" height="34"></a>
+    <nav aria-label="أقسام الصفحة"><a href="#about">عني</a><a href="#ventures">اللي ببنيه</a><a href="#skills">بعمل إيه</a><a href="#tv">التلفزيون</a><a href="#contact">تواصل</a></nav>
+    <a class="btn btn-mint" href="https://wa.me/201019008123" target="_blank" rel="noopener">كلّمني</a>
+  </div>
+  <i class="prog" id="prog"></i>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <p class="hi rv">hey, I'm Etiba</p>
+      <h1 class="rv" style="--d:.08s">محمد عتيبة<span class="en">Mohamed Etiba</span></h1>
+      <p class="roles rv" style="--d:.16s">مؤسس <span class="rot" id="rot"><span class="on">فلك</span><span>سوووبر دكتور</span><span>بندا</span><span>برا الروشتة</span><span>بيزنس مع عتيبة</span></span></p>
+      <p class="lede rv" style="--d:.24s">بساعد البيزنس الصغير والمتوسط يكبر، بحلول ذكية وتكلفة قليلة. بشتغل في التسويق والمبيعات والتكنولوجيا، والصفحة دي فيها كل اللي ببنيه.</p>
+      <div class="ctas rv" style="--d:.32s"><a class="btn btn-mint" href="#ventures">شوف اللي ببنيه</a><a class="btn btn-line" href="https://wa.me/201019008123" target="_blank" rel="noopener">كلّمني واتساب</a></div>
+    </div>
+    <div class="me rv" style="--d:.2s">
+      <div class="ring" aria-hidden="true"></div>
+      <div class="arch"><img src="assets/etiba.jpg" alt="محمد عتيبة" width="680" height="675"></div>
+      <span class="chip c1"><i></i>مصر · السعودية · عُمان</span>
+      <span class="chip c2"><i></i>بيزنس + تكنولوجيا</span>
+      <span class="chip c3"><i></i>بحب التنس</span>
+    </div>
+  </div>
+  <span class="scrollcue" aria-hidden="true"></span>
+</section>
+
+<section class="nums" aria-label="أرقام">
+  <div class="wrap"><div class="row">
+    <div class="n rv"><b><span data-count="3">3</span></b><span>دول بنشتغل فيها: مصر والسعودية وعُمان</span></div>
+    <div class="n rv" style="--d:.08s"><b><span data-count="4.1" data-dec="1">4.1</span>M</b><span>مشاهدة في سنة لصفحة دكتور واحد بنديرها</span></div>
+    <div class="n rv" style="--d:.16s"><b>+<span data-count="32">32</span></b><span>حلقة بودكاست طبي</span></div>
+    <div class="n rv" style="--d:.24s"><b><span data-count="4">4</span>+</b><span>قنوات تلفزيون مسوّق معتمد ليها</span></div>
+  </div></div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">about me</p>
+      <h2 class="h2 rv">بيزنس، وتسويق، وتكنولوجيا في نفس الوقت</h2>
+      <p class="big rv">اشتغلت مع براندات طبية وغير طبية، وبحب أدخل في تفاصيل البيزنس نفسه مش التسويق بس. هدفي إن <mark>المشروع يكبر بأقل تكلفة ممكنة</mark>، وإن كل جنيه يتصرف يرجع بنتيجة تتقاس.</p>
+    </div>
+    <div class="vals">
+      <div class="val rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><div><b>نمو بتكلفة قليلة</b><span>حلول على قد الميزانية، وأولوية للي بيجيب نتيجة أسرع.</span></div></div>
+      <div class="val rv" style="--d:.08s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><div><b>التكنولوجيا في خدمة البيزنس</b><span>مواقع وأنظمة CRM وأتمتة بالذكاء الاصطناعي، تخلي الفريق يشتغل أسرع.</span></div></div>
+      <div class="val rv" style="--d:.16s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21c1-4 4-6 7-6s6 2 7 6"/><path d="M16 4a4 4 0 0 1 0 8M22 21c-.5-3-2-5-4-5.6"/></svg></span><div><b>شغل شخصي مع كل عميل</b><span>بشتغل بنفسي مع عدد محدود، عشان أركز في كل مشروع.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ventures" id="ventures">
+  <div class="wrap">
+    <p class="eyebrow rv">what I'm building</p>
+    <h2 class="h2 rv">اللي ببنيه</h2>
+    <p class="sub rv">كل مشروع ليه صفحته. دوس على أي كارت وهيفتحلك.</p>
+    <div class="vgrid">
+      <a class="v rv" href="https://falak.agency" target="_blank" rel="noopener">
+        <div class="top t-falak"><span class="mark">FALAK<small>فلك</small></span></div>
+        <div class="body"><span class="tag">وكالة حلول أعمال</span><h3>فلك</h3><p>تسويق، وإعلانات، ومتاجر إلكترونية، وإنتاج محتوى، ومبيعات. في مصر والسعودية وعُمان.</p><span class="go">falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
+      </a>
+      <a class="v rv" style="--d:.08s" href="https://superdoctor.falak.agency" target="_blank" rel="noopener">
+        <div class="top"><img src="assets/as2.jpg" alt="" loading="lazy"></div>
+        <div class="body"><span class="tag">أول حاضنة أعمال طبية</span><h3>سوووبر دكتور</h3><p>برنامج بيبني اسم الدكتور أونلاين: بودكاست، وسوشيال ميديا، وتصوير، وظهور تلفزيوني.</p><span class="go">superdoctor.falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
+      </a>
+      <a class="v rv" style="--d:.16s" href="https://baraelroshta.falak.agency" target="_blank" rel="noopener">
+        <div class="top"><img src="assets/studio.jpg" alt="" loading="lazy"></div>
+        <div class="body"><span class="tag">بودكاست طبي</span><h3>برا الروشتة</h3><p>دكتور وضيف من بره الطب، بيتكلموا في الصحة بلغة الناس.</p><span class="go">baraelroshta.falak.agency<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
+      </a>
+      <a class="v rv" href="https://pandacg.org" target="_blank" rel="noopener">
+        <div class="top t-panda"><span class="mark">PANDA<small>بندا</small></span></div>
+        <div class="body"><span class="tag">مكتب تصميم هندسي</span><h3>بندا</h3><p>تصميم معماري وإظهار، للمكاتب والشركات الهندسية.</p><span class="go">pandacg.org<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
+      </a>
+      <div class="v soon rv" style="--d:.08s">
+        <div class="top t-ic"><span class="mark">I.C<small>Robotics Schools</small></span></div>
+        <div class="body"><span class="tag">تعليم STEM</span><h3>I.C Robotics Schools</h3><p>برامج ذكاء اصطناعي وروبوتات وبرمجة لمدارس K-12.</p><span class="go">قريب</span></div>
+      </div>
+      <a class="v rv" style="--d:.16s" href="https://www.facebook.com/profile.php?id=61585452014440" target="_blank" rel="noopener">
+        <div class="top" style="background:var(--deep)"><img src="assets/etiba-logo-white.svg" alt="" style="width:62%;height:auto;object-fit:contain"></div>
+        <div class="body"><span class="tag">صفحتي</span><h3>بيزنس مع عتيبة</h3><p>أفكار وحلول لنمو البيزنس بتكلفة قليلة، وشروحات لو هتنفذ بنفسك.</p><span class="go">facebook<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M8 7h9v9"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <p class="eyebrow rv">what I do</p>
+    <h2 class="h2 rv">بشتغل في إيه</h2>
+    <div class="list">
+      <div class="sk rv"><span class="no">01</span><h3>إعلانات ممولة</h3><p>حملات مبيعات وحجوزات، بإعادة استهداف واختبارات وقياس حقيقي.</p><div class="tools"><span>Meta</span><span>Google Ads</span><span>Snapchat</span><span>TikTok</span></div></div>
+      <div class="sk rv" style="--d:.08s"><span class="no">02</span><h3>متاجر إلكترونية</h3><p>من التصميم للإطلاق، ومعاها التتبع والـSEO.</p><div class="tools"><span>Salla</span><span>EasyOrders</span><span>WooCommerce</span></div></div>
+      <div class="sk rv" style="--d:.16s"><span class="no">03</span><h3>هوية وبراندينج</h3><p>لوجو وهوية كاملة ومواد تسويقية بتعيش مع البراند.</p></div>
+      <div class="sk rv"><span class="no">04</span><h3>مواقع وأنظمة بالـAI</h3><p>مواقع سريعة، وأنظمة CRM ومتابعة للفريق، وأتمتة للشغل المتكرر.</p><div class="tools"><span>AI</span><span>CRM</span><span>Apps Script</span></div></div>
+      <div class="sk rv" style="--d:.08s"><span class="no">05</span><h3>محتوى وبودكاست وتلفزيون</h3><p>إنتاج محتوى، وبودكاست، وحجز ظهور على القنوات.</p></div>
+      <div class="sk rv" style="--d:.16s"><span class="no">06</span><h3>مبيعات وتيلسيلز</h3><p>بناء فريق مبيعات وخطط متابعة، أو البيع بالعمولة.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="clients" aria-label="عملاء اشتغلت معاهم">
+  <div class="wrap"><p class="eyebrow rv">trusted by</p><h2 class="h2 rv">عملاء اشتغلت معاهم</h2></div>
+  <div class="marq" aria-hidden="true" id="m1"></div>
+  <div class="marq rev" aria-hidden="true" id="m2"></div>
+</section>
+
+<section class="tv" id="tv">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow rv">on air</p>
+      <h2 class="h2 rv">مسوّق معتمد لقنوات تلفزيون</h2>
+      <p class="sub rv">بحجز ظهور وبرامج ومساحات إعلانية للبراندات والدكاترة، على قنوات زي:</p>
+      <div class="chans rv"><span>Ten</span><span>القاهرة والناس</span><span>هي</span><span>المحور</span><span>وغيرها</span></div>
+    </div>
+    <div class="tvpics rv" style="--d:.1s"><img class="p1" src="assets/tv-set.jpg" alt="ضيف مع مذيعة في استوديو" loading="lazy"><img class="p2" src="assets/podcast-cover.jpg" alt="غلاف بودكاست برا الروشتة" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="off">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow rv">off work</p><h2 class="h2 rv">بره الشغل</h2></div>
+    <div class="o o1 rv"><svg class="emoji ball" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#D9F26A"/><path d="M10 22c10 6 14 20 6 34M54 42c-10-6-14-20-6-34" fill="none" stroke="#fff" stroke-width="3"/></svg><h3>تنس</h3><p>أحسن طريقة أفصل بيها وأرجع أفكر أوضح.</p></div>
+    <div class="o o2 rv" style="--d:.08s"><svg class="emoji" viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="24" r="10" fill="#8FE3D4"/><circle cx="42" cy="24" r="10" fill="#E05AA3"/><path d="M6 54c2-10 8-15 16-15s14 5 16 15M26 54c2-10 8-15 16-15s14 5 16 15" fill="none" stroke="#fff" stroke-width="3"/></svg><h3>ناس جديدة</h3><p>بحب أتعرف على ناس وأسمع تجاربهم في البيزنس.</p></div>
+    <div class="o o3 rv" style="--d:.16s"><svg class="emoji" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="32" rx="4" fill="none" stroke="#fff" stroke-width="3"/><path d="M20 26l6 6-6 6M32 38h12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>تكنولوجيا</h3><p>بجرب كل أداة جديدة، خصوصًا اللي فيها ذكاء اصطناعي.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow rv">let's talk</p>
+    <h2 class="h2 rv">عندك بيزنس عايز يكبر؟</h2>
+    <p class="sub rv">ابعتلي على واتساب أو على صفحتي، وأرد عليك بنفسي.</p>
+    <div class="links rv">
+      <a class="lk wa" href="https://wa.me/201019008123" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg><span dir="ltr">01019008123</span></a>
+      <a class="lk" href="https://www.facebook.com/profile.php?id=61585452014440" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>بيزنس مع عتيبة</a>
+      <a class="lk" href="https://m.me/61585452014440" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.4 2 2 6.1 2 11.6c0 2.9 1.2 5.4 3.2 7.1V22l3-1.7c1.2.3 2.4.5 3.8.5 5.6 0 10-4.1 10-9.6S17.6 2 12 2zm1 12.9-2.5-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7z"/></svg>ماسنجر</a>
+      <a class="lk" href="https://www.linkedin.com/in/mohamedetiba" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.5-2.1 2.9V21H9z"/></svg>LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><img src="assets/etiba-logo-white.svg" alt="بيزنس مع عتيبه"><span>© 2026 محمد عتيبة · bwetiba.falak.agency</span></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+$$('.rv').forEach(el=>io.observe(el));
+// bar + progress + active link
+const bar=$('#bar'),prog=$('#prog'),links=$$('.bar nav a');
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;bar.classList.toggle('solid',y>40);prog.style.width=(h>0?y/h*100:0)+'%';
+  let cur='';$$('main section[id]').forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+// rotating roles
+(function(){const sp=$$('#rot span');if(calm||sp.length<2)return;let i=0;setInterval(()=>{const a=sp[i];a.classList.remove('on');a.classList.add('out');i=(i+1)%sp.length;const b=sp[i];b.classList.remove('out');b.classList.add('on');setTimeout(()=>a.classList.remove('out'),500)},2200)})();
+// count up when visible
+function countUp(el){const to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now();(function tick(t){const k=Math.max(0,Math.min(1,(t-t0)/1300)),e=1-Math.pow(1-k,3);el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(tick)})(t0)}
+if(!calm){const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countUp(e.target);co.unobserve(e.target)}}),{threshold:.6});$$('[data-count]').forEach(el=>{el.textContent=(0).toFixed(+(el.dataset.dec||0));co.observe(el)})}
+// clients marquee (duplicated so it loops seamlessly)
+const L=['samy','madar','gohara','biondi','miracle','basra','bioskin','comma','dental','heba'].map(n=>`<span class="cl"><img src="assets/logo-${n}.png" alt="" loading="lazy"></span>`).join('');
+const T=['iBrand','مشالح المهدي الملكية','محمد حامد فاشون','ARVI Real Estate','إسلام للرخام','معرض أبو الفتوح','جوهر للتطوير العقاري','Glowy Clinic','FITDOSE','عالم الدواء'].map(n=>`<span class="cl">${n}</span>`).join('');
+$('#m1').innerHTML=L+L;$('#m2').innerHTML=T+T;
+// soft 3D tilt on venture cards
+if(!calm&&matchMedia('(hover:hover)').matches)$$('.v').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${-y*6}deg) rotateY(${x*6}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+</script>
+</body>
+</html>
